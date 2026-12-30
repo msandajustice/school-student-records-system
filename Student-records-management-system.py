@@ -1,3 +1,4 @@
+
 print("\n============================================")
 print("      SCHOOL STUDENT RECORDS SYSTEM")
 print("============================================")
@@ -40,9 +41,3 @@ def search_students(regnumber):
             return student
 
     return None
-
-
-
-
-
-
